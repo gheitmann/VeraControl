@@ -1,0 +1,1943 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackageClass xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Version>2.0</Version>
+  <Groups>
+    <Items>
+      <GroupItem Name="Default">
+        <ParentGroup />
+        <DisplayName>Default</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Default</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\bin\Debug\VeraControl.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7313a25a-e5a1-46e7-af14-613b3d1294df}-VeraControl.dll</ZipFileName>
+              <DestinationFilename>%Plugins%\Windows\VeraControl.dll</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Default\VeraControl.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{028d1570-2f3e-4ddb-9721-36f94cca1de5}-VeraControl.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Default\VeraControl.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Default\VeraDialogActionTrigger.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{09937fdb-eda7-4fb5-a0c6-b94788cacdb6}-VeraDialogActionTrigger.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Default\VeraDialogActionTrigger.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Default\VeraDialogDeviceControl.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{507aff1a-15af-493d-b9b4-40ef11cfc4cd}-VeraDialogDeviceControl.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Default\VeraDialogDeviceControl.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\DefaultWide\VeraControl.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{85789702-644a-4d04-b55c-8d1b76947ba4}-VeraControl.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\VeraControl.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\DefaultWide\VeraDialogActionTrigger.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{34942e3c-61c3-4475-809b-89fb17f84fbb}-VeraDialogActionTrigger.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\VeraDialogActionTrigger.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\DefaultWide\VeraDialogDeviceControl.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{81cf93f1-6f6f-46de-9370-e4c75596ca9d}-VeraDialogDeviceControl.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\VeraDialogDeviceControl.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\DefaultWide\VeraDialogSceneControl.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cced0cd3-b45e-4cf1-af86-d268fa728b06}-VeraDialogSceneControl.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\VeraDialogSceneControl.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Default\VeraDialogSceneControl.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{77a408e1-11da-4375-83bb-6b197c362f88}-VeraDialogSceneControl.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Default\VeraDialogSceneControl.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Titan\VeraControl.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{22e71731-936d-4b15-81f8-34ccebd7cc0d}-VeraControl.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\VeraControl.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Titan\VeraDialogActionTrigger.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{25428993-30aa-4bc3-908e-d99dd5c7efbf}-VeraDialogActionTrigger.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\VeraDialogActionTrigger.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Titan\VeraDialogDeviceControl.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f8ca695d-e5db-453a-aa0a-8e102a342883}-VeraDialogDeviceControl.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\VeraDialogDeviceControl.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Titan\VeraDialogSceneControl.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3f236831-9424-4370-92b1-f0779833f42e}-VeraDialogSceneControl.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\VeraDialogSceneControl.xml</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="IconsDefault">
+        <DisplayName>Icons-default</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>IconsDefault</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Binary_Light_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{89116eb0-9f8f-4115-8585-47c31626e2f2}-Binary_Light_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Binary_Light_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Binary_Light_100.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6bb2f991-9a12-485d-b619-127cf337a8e6}-Binary_Light_100.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Binary_Light_100.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\default_panel.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e50d693c-667a-4bca-9b98-94a88d9a26f3}-default_panel.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\default_panel.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Dimmable_Light_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c4930324-5849-4cfb-b4cb-366999094a0d}-Dimmable_Light_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Dimmable_Light_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Dimmable_Light_100.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fb44ba6e-e418-469b-8ba4-3fe1a064bb6e}-Dimmable_Light_100.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Dimmable_Light_100.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Dimmable_Light_25.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7b289b0b-bae4-4636-a12e-ba59429f0cf3}-Dimmable_Light_25.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Dimmable_Light_25.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Dimmable_Light_50.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f75631ed-96fe-4349-9be5-d278daff8cba}-Dimmable_Light_50.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Dimmable_Light_50.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Dimmable_Light_75.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{efb6ef6a-7cdf-48bf-b675-d45378f156e4}-Dimmable_Light_75.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Dimmable_Light_75.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Door_Lock.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{df1a20d3-936c-4b7b-89c5-fb509a998cf2}-Door_Lock.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Door_Lock.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Door_Lock_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b1eaf501-4274-4a7f-9e7a-fbcf5cccf440}-Door_Lock_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Door_Lock_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Door_Lock_100.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f9f6e928-f0fb-4212-8994-c88ae2981829}-Door_Lock_100.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Door_Lock_100.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\energy.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{53f9d0bd-c18e-40ee-8c54-d319744bc032}-energy.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\energy.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\findvera.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d66f0720-f31a-494f-8f48-d573342f04bb}-findvera.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\findvera.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Generic_IO.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5c67f3ea-9e86-4b21-adcf-5a8cb00e94c0}-Generic_IO.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Generic_IO.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\generic_sensor.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{48c7aff1-ff51-4c34-873a-9bb717a11eb1}-generic_sensor.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\generic_sensor.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Humidity_Sensor.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{eee55fd4-330f-40a8-b3e1-c728e9ae40cc}-Humidity_Sensor.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Humidity_Sensor.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Insteon.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7316caa2-a4c9-43e9-9a11-4491aa20e358}-Insteon.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Insteon.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Light_Sensor.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cfb228c8-c039-41b3-8388-e1292b40d568}-Light_Sensor.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Light_Sensor.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Motion_Sensor_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4c0ff3e4-6770-4f74-9baf-92e3fefc783b}-Motion_Sensor_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Motion_Sensor_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Motion_Sensor_100.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f84bc452-70f3-4bbf-ae56-00fc3182a8f3}-Motion_Sensor_100.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Motion_Sensor_100.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Power_Meter.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{968b6884-21e9-4357-99d5-b4368901d7b4}-Power_Meter.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Power_Meter.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Scenes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d4724f5a-6a6e-4702-b122-58d48b4d6822}-Scenes.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Scenes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Temperature_Sensor.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cd6d14cf-c7d2-4258-a8b4-4ac0c02ac1da}-Temperature_Sensor.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Temperature_Sensor.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Thermostat.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6e4a50f0-98dd-4752-af25-7d260e6c4387}-Thermostat.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Thermostat.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{81d4d577-b083-4b25-ad60-86ae9f624f8b}-Window_Covering.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Window_Covering.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Ip_Camera.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9798eb40-4335-4f68-bb2a-fd0f0d5fbe1e}-Ip_Camera.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Ip_Camera.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\IR_Transmitter.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{53a9dd83-eab8-438e-baba-8a268ee55847}-IR_Transmitter.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\IR_Transmitter.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\location.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a76e2517-8056-4311-97b4-181db1ac212e}-location.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\location.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\music_audio.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a08262fe-c4ab-46f9-aaa0-7c1df5132a94}-music_audio.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\music_audio.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\plugins.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ac0d4441-6541-40ff-bec2-7dd1d56b9397}-plugins.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\plugins.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\USB_UIRT.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{551b3c18-0551-4f3a-bb9c-00cc1f9a4875}-USB_UIRT.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\USB_UIRT.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\users.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e052286c-3cda-4b21-bb78-985eefdba6e6}-users.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\users.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Zwave.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{81a313d6-96ac-4fcf-a7ed-fcd37bde69d8}-Zwave.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Zwave.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Ip_Camera.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{433c3d38-38fd-40d7-8113-4cfacd60f3d4}-Ip_Camera.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Ip_Camera.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\location.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2823c561-dbd2-46fc-841c-8439218fcb7d}-location.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\location.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\OpenList.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d0f2d3b6-9ed2-46d2-8835-ac37248e1e95}-OpenList.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\OpenList.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Scenes_active.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{941258f4-e7fc-4f69-8747-aa34eac2daf6}-Scenes_active.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Scenes_active.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Sprinkler.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{963b5319-3ef5-4c08-b3e7-9e8373679e0d}-Sprinkler.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Sprinkler.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\state_command_error.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{18f2cc3a-dba6-4d45-8f92-156653801e96}-state_command_error.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\state_command_error.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\state_connection_error.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3fade779-5798-4a75-b68b-41cb83cd7373}-state_connection_error.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\state_connection_error.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\state_error.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6cfedbe8-a669-41c6-91b1-4117dc2f7595}-state_error.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\state_error.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\state_pending.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7e67de6c-9aef-4b48-ad0d-2c3e16c93b24}-state_pending.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\state_pending.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\state_success.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c37da331-8478-4be6-8eed-4fec1dea3fd8}-state_success.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\state_success.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\back.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f79b3f6f-4c5a-4191-9bc7-4c1d9935e6cc}-back.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\back.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Motion_Sensor_bypass.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{66a0c7b4-5521-4bed-af4c-faf90ca114f3}-Motion_Sensor_bypass.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Motion_Sensor_bypass.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\room.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ed4a1bf8-fc80-42c1-a2a0-f715278793e4}-room.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\room.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5f51e65a-0d4d-4139-bdc5-2d0e297bfe56}-Window_Covering_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Window_Covering_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering_100.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bf2c69e0-957d-4869-91b3-514ea6620153}-Window_Covering_100.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Window_Covering_100.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering_25.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9283be3f-62ae-42ae-b665-e6a506c2d0d6}-Window_Covering_25.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Window_Covering_25.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering_50.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ecef5e34-97c4-45c4-8026-3fab2413ae9b}-Window_Covering_50.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Window_Covering_50.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering_75.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f1ebac2f-1a07-4c79-9cba-0a5992f26af8}-Window_Covering_75.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Window_Covering_75.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Thumbs.db</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2dc1e254-a2f0-4d5c-b9fe-e0784896da38}-Thumbs.db</ZipFileName>
+              <DestinationFilename>%Skin%\Default\media\Vera\Thumbs.db</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="IconsDefaultWide">
+        <DisplayName>IconsDefaultWide</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>IconsDefaultWide</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Binary_Light_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6b52dea7-10b3-47f0-b501-fb4066d4401f}-Binary_Light_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Binary_Light_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Binary_Light_100.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{038b63d1-5117-45d2-aabd-e71be925cd82}-Binary_Light_100.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Binary_Light_100.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\default_panel.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b73ea654-f982-4b56-9545-6b37eedbe50d}-default_panel.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\default_panel.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Dimmable_Light_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f7b771b8-1e81-4b03-aa0e-e543828ebae6}-Dimmable_Light_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Dimmable_Light_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Dimmable_Light_100.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{94401be2-c4ff-4ffb-b5cc-467a2a56ce09}-Dimmable_Light_100.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Dimmable_Light_100.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Dimmable_Light_25.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{573a2fa0-792d-4f96-8b6f-77c132b401d9}-Dimmable_Light_25.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Dimmable_Light_25.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Dimmable_Light_50.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a22acfc5-030e-46b9-b3f2-a3d7715c686e}-Dimmable_Light_50.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Dimmable_Light_50.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Dimmable_Light_75.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{00f2700c-279b-4f65-80a4-c6bf492bfedc}-Dimmable_Light_75.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Dimmable_Light_75.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Door_Lock.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8c082e30-634c-4522-b8c6-21ed2f1da157}-Door_Lock.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Door_Lock.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Door_Lock_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f4995882-0621-4a4b-b872-5dc4dd375874}-Door_Lock_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Door_Lock_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Door_Lock_100.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{056c0d53-e453-4c10-aa53-7cc9e2feeeec}-Door_Lock_100.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Door_Lock_100.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\energy.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1b31597a-7ee0-431f-ac40-2c6f4ef900a1}-energy.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\energy.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\findvera.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cca1d9fa-0a0c-4e82-8640-335e965f0944}-findvera.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\findvera.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Generic_IO.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b5124f9f-e8bb-4c30-813c-ff06b9064f2b}-Generic_IO.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Generic_IO.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\generic_sensor.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9dac2abb-b92b-4f34-987b-89befad576e4}-generic_sensor.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\generic_sensor.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Humidity_Sensor.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a4e8847b-7b39-4a7b-b2d3-4f3be63991f6}-Humidity_Sensor.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Humidity_Sensor.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Insteon.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d3df16fc-e295-4af2-8757-37b245cc6522}-Insteon.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Insteon.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Light_Sensor.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7f28ddf2-f66b-4726-bd27-53062fa65451}-Light_Sensor.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Light_Sensor.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Motion_Sensor_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{11842716-9e2a-4226-8af5-57240474673c}-Motion_Sensor_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Motion_Sensor_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Motion_Sensor_100.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{490ebe21-fa83-4cab-bd25-62d09902bc52}-Motion_Sensor_100.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Motion_Sensor_100.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Power_Meter.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c7e21c80-2566-4ae8-a656-24f36c0dee24}-Power_Meter.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Power_Meter.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Scenes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6a32f914-e28c-4bb5-b6bd-633c527f26fe}-Scenes.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Scenes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Temperature_Sensor.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{40cc3e24-e58d-49d5-8747-0e7c8421e57d}-Temperature_Sensor.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Temperature_Sensor.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Thermostat.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{26667211-641d-4524-88ac-8d8a07998da6}-Thermostat.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Thermostat.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{10317a0b-8169-4b3c-acff-db60a3118d2e}-Window_Covering.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Window_Covering.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Ip_Camera.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e3859750-0172-4b85-acc1-d39e89c8cf29}-Ip_Camera.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Ip_Camera.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\IR_Transmitter.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{49637889-6452-4bf4-a055-d0d3f9b75aed}-IR_Transmitter.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\IR_Transmitter.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\location.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7508be47-6587-49ef-a1fe-24c5caddfcfe}-location.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\location.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\music_audio.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8bbb4ef9-0f53-4cd2-a03c-7fcf04a5cf3b}-music_audio.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\music_audio.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\plugins.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fe1a5914-080e-4d19-8cfb-cb15ecf29fb4}-plugins.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\plugins.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\USB_UIRT.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{91e9dbd6-0776-43a6-909e-ad625cc4376f}-USB_UIRT.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\USB_UIRT.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\users.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1a4dae24-7e9e-4aaf-9ce0-55950d6f8f86}-users.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\users.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Zwave.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8fd8bdd9-c2c5-4a1f-8f3d-7407e56b25b7}-Zwave.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Zwave.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Ip_Camera.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d2baea25-e088-4345-8eec-a2b6a69c0c53}-Ip_Camera.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Ip_Camera.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\location.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0fe2a1ae-a16e-4982-95ea-b3f2d39566e6}-location.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\location.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\OpenList.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c16743c4-f761-44a9-b445-957c578316df}-OpenList.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\OpenList.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Scenes_active.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5eac4313-bb76-4eca-8421-94e09c66d2fb}-Scenes_active.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Scenes_active.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Sprinkler.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4b8f574f-8b61-498f-b362-c694be22b6b0}-Sprinkler.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Sprinkler.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\state_command_error.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5bf887a8-1a16-4bde-9794-1822b1c61a94}-state_command_error.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\state_command_error.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\state_connection_error.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b932abc3-b1ab-475a-ae92-e383a3b902e9}-state_connection_error.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\state_connection_error.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\state_error.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bb5b2623-84d1-4294-8609-276fe84ca551}-state_error.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\state_error.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\state_pending.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fd4c4aa2-b6bc-44df-a314-2d3762ede6e9}-state_pending.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\state_pending.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\state_success.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c0a2ca25-4cb3-4bd9-9131-b8010f4cf64a}-state_success.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\state_success.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\back.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4a54bf43-c3de-4025-8373-322282d6c185}-back.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\back.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Motion_Sensor_bypass.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{61436e7e-33c7-43f5-aeab-cd4670566989}-Motion_Sensor_bypass.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Motion_Sensor_bypass.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\room.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1778af59-1402-4fdb-8728-b12ed4302e75}-room.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\room.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{42428dee-0d2f-4b6e-a93b-86a14cf0fa7b}-Window_Covering_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Window_Covering_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering_100.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{05ee0b05-dfc8-4f3b-9ac4-2f62680933f1}-Window_Covering_100.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Window_Covering_100.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering_25.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{97f8c18c-2139-4910-b07a-12090b951d44}-Window_Covering_25.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Window_Covering_25.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering_50.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{10df74bf-d706-43b1-bdf3-e2175f4bf5b1}-Window_Covering_50.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Window_Covering_50.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering_75.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bf7a8ca3-ee4b-4847-ac47-b6a1d1afe94d}-Window_Covering_75.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Window_Covering_75.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Thumbs.db</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3d9d438f-e6d8-4a92-9c39-5e7e71c9f84d}-Thumbs.db</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\media\Vera\Thumbs.db</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="IconsTitan">
+        <ParentGroup />
+        <DisplayName>IconsTitan</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>IconsTitan</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\back.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{77f09832-8204-4658-8bc5-0bf709fb97ec}-back.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\back.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Binary_Light_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f3813086-942b-4a97-b613-0bff9dee1787}-Binary_Light_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Binary_Light_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Binary_Light_100.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4d7e2285-7b47-4371-baf2-97113bff5214}-Binary_Light_100.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Binary_Light_100.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\default_panel.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2c27e613-89e0-48d3-a446-0d753b380b73}-default_panel.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\default_panel.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Dimmable_Light_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c2a89999-8846-4036-a21a-1dd560d88a4d}-Dimmable_Light_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Dimmable_Light_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Dimmable_Light_25.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e7c280fa-44ef-421d-8409-db0f5276b1ff}-Dimmable_Light_25.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Dimmable_Light_25.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Dimmable_Light_50.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4631aeb3-5f52-41ea-8a6e-949f00819877}-Dimmable_Light_50.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Dimmable_Light_50.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Dimmable_Light_75.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e6badb5c-b540-4fac-ae1f-b7221487e561}-Dimmable_Light_75.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Dimmable_Light_75.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Dimmable_Light_100.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cc2df5fc-f6f2-463b-9b2a-fded2712f35d}-Dimmable_Light_100.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Dimmable_Light_100.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Door_Lock.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4aa9776a-544d-4c7b-81ae-c302259946ac}-Door_Lock.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Door_Lock.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Door_Lock_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{767ceaa3-6c66-48cd-a5a4-40d882751baf}-Door_Lock_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Door_Lock_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Door_Lock_100.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{925d941c-a8c9-433a-8715-a97a6c148b4c}-Door_Lock_100.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Door_Lock_100.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\energy.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1242f027-243b-4ff6-8720-2af7cd718b19}-energy.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\energy.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\findvera.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{362e1604-3376-43b5-8f10-9eae03e8efa4}-findvera.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\findvera.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Generic_IO.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2088e8a3-44be-44f5-a449-31e202f89727}-Generic_IO.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Generic_IO.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\generic_sensor.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5156afdd-a23d-4b29-b56b-e533f7e2c10c}-generic_sensor.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\generic_sensor.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Humidity_Sensor.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{76c68f47-7e0b-4a80-bfb9-e336bfabaa22}-Humidity_Sensor.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Humidity_Sensor.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Insteon.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{66fedbab-e99b-4a71-9866-db9b62d1614a}-Insteon.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Insteon.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Ip_Camera.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5bf94da9-3dcb-4d1a-9e74-7eaae095fcf1}-Ip_Camera.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Ip_Camera.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\IR_Transmitter.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{48a2e85b-9604-4e45-8c19-970e4cc18975}-IR_Transmitter.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\IR_Transmitter.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Light_Sensor.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{18c40c5b-e250-4bd5-92fa-df14c08e0795}-Light_Sensor.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Light_Sensor.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\location.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6cc1d68b-b1ff-4f27-8cfd-7eb8d1349588}-location.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\location.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Motion_Sensor_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{86ba17b4-596c-4590-b507-510d70f8f62e}-Motion_Sensor_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Motion_Sensor_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Motion_Sensor_100.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7ce5387c-57c9-47ef-97f2-bd605a2a3293}-Motion_Sensor_100.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Motion_Sensor_100.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Motion_Sensor_bypass.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8429405c-0dfd-4caf-a268-62caa650250e}-Motion_Sensor_bypass.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Motion_Sensor_bypass.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\music_audio.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{efd3bf56-1d2f-435a-83b4-c6fcf8515e3b}-music_audio.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\music_audio.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\OpenList.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fd533c41-31ac-4b07-9118-56bf91401650}-OpenList.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\OpenList.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\plugins.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{66345605-e63c-4d18-b726-644b1fb09a1a}-plugins.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\plugins.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Power_Meter.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{03127390-f14f-419c-b9ed-bb6ccf90c265}-Power_Meter.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Power_Meter.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\room.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{80e99928-1447-4633-a7a0-9ce2e618b379}-room.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\room.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Scenes.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ef690c68-b039-43b8-8d16-dd171a38ba6e}-Scenes.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Scenes.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Scenes_active.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5fe0f789-331b-4a59-a63f-bdb3673a6d50}-Scenes_active.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Scenes_active.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Sprinkler.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{afcb5307-3814-4dc5-b510-271d3a2eab77}-Sprinkler.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Sprinkler.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\state_command_error.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2b20cf89-0b40-4237-a3f0-850d83aef4e0}-state_command_error.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\state_command_error.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\state_connection_error.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0a9db457-4748-4803-814e-c92eba7e7732}-state_connection_error.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\state_connection_error.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\state_error.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f122cba1-2893-4cd5-8db7-e5f3afd4b7a4}-state_error.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\state_error.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\state_pending.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{43e8dbdc-b394-4212-a727-d03aee1eee40}-state_pending.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\state_pending.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\state_success.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4afbc9d6-9752-4a6e-9337-660551568e59}-state_success.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\state_success.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Temperature_Sensor.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{63cfcd82-85c7-4ed7-be66-98c80e9faed2}-Temperature_Sensor.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Temperature_Sensor.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Thermostat.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8625492e-736f-4504-94da-2f34f876d85f}-Thermostat.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Thermostat.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\USB_UIRT.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{38a8edaf-4da5-44da-85e2-8034c3fc915a}-USB_UIRT.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\USB_UIRT.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\users.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2cb16386-99a5-40ec-b325-692d7fab94e7}-users.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\users.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{60356a8f-66d2-47b7-bc70-91ccc8b87a13}-Window_Covering.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Window_Covering.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering_0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f5506f2a-6a08-4350-b37a-38408de3e7a6}-Window_Covering_0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Window_Covering_0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering_25.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8574096e-4c81-484b-8320-0778670ac938}-Window_Covering_25.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Window_Covering_25.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering_50.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{50c18daf-330c-4452-9413-a93156c8a30d}-Window_Covering_50.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Window_Covering_50.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering_75.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b32c2c2d-affe-4c21-b2ae-77e0f52f87c7}-Window_Covering_75.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Window_Covering_75.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Window_Covering_100.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6da624f3-df99-4e9b-b67e-57904332c403}-Window_Covering_100.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Window_Covering_100.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\skin\Media\Vera\Zwave.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b621d814-f129-4ae2-97ca-06ed7a4bc801}-Zwave.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\media\Vera\Zwave.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+    </Items>
+  </Groups>
+  <Sections>
+    <Items>
+      <SectionItem Guid="f47c168b-0a86-4bee-ac91-76cc8511b6da" Name="Welcome Screen" ConditionGroup="Default">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>Welcome to the Extension Installer for [Name]</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Description">
+              <Value>This will install [Name] version [Version] on your computer.
+It is recommended that you close all other applications before continuing.
+Click Next to continue or Cancel to exit Setup.</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Welcome Screen</PanelName>
+        <WizardButtonsEnum>NextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="7719bf74-822b-47a6-be0f-cd876c40bcae" Name="Install Section" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value>Do not forget config this plugin, after installation!!!</Value>
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value>- Run MediaPortal configuration-tool to enable VeraContoller
+- Hit also the config button and set Vera's IP-address</Value>
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="">
+              <Params>
+                <Items />
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+          </Items>
+        </Actions>
+        <IncludedGroups>
+          <string>Default</string>
+          <string>IconsDefault</string>
+          <string>IconsDefaultWide</string>
+          <string>IconsTitan</string>
+        </IncludedGroups>
+        <PanelName>Install Section</PanelName>
+        <WizardButtonsEnum>Next</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="50a84c38-e290-4043-9691-d1410eed9968" Name="Setup Complete" ConditionGroup="Default">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>The Extension Installer Wizard has successfully installed [Name].
+
+Do not forget to configure the Vera Control plug in.
+
+ </Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Show radio buttons">
+              <Value>NO</Value>
+              <ValueType>Bool</ValueType>
+              <Description>Use radiobutton in place of combobox</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Setup Complete</PanelName>
+        <WizardButtonsEnum>Finish</WizardButtonsEnum>
+      </SectionItem>
+    </Items>
+  </Sections>
+  <Dependencies>
+    <Items>
+      <DependencyItem>
+        <Type>Skin</Type>
+        <Id />
+        <MinVersion>
+          <Major>1</Major>
+          <Minor>1</Minor>
+          <Build>6</Build>
+          <Revision>27644</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>1</Major>
+          <Minor>4</Minor>
+          <Build>0</Build>
+          <Revision>0</Revision>
+        </MaxVersion>
+        <WarnOnly>false</WarnOnly>
+        <Message>requires MediaPortal version 1.1.6.27644  to 1.4.0.0</Message>
+        <Name>MediaPortal</Name>
+      </DependencyItem>
+      <DependencyItem>
+        <Type>MediaPortal</Type>
+        <Id />
+        <MinVersion>
+          <Major>1</Major>
+          <Minor>1</Minor>
+          <Build>6</Build>
+          <Revision>27644</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>1</Major>
+          <Minor>1</Minor>
+          <Build>6</Build>
+          <Revision>27644</Revision>
+        </MaxVersion>
+        <WarnOnly>false</WarnOnly>
+        <Message>requires MediaPortal version 1.1.6.27644 to 1.1.6.27644.</Message>
+        <Name>MediaPortal</Name>
+      </DependencyItem>
+    </Items>
+  </Dependencies>
+  <PluginDependencies>
+    <Items>
+      <PluginDependencyItem AssemblyName="VeraControl.dll">
+        <CompatibleVersion>
+          <Items>
+            <CompatibleVersionItem>
+              <MinRequiredVersion>1.1.6.27644</MinRequiredVersion>
+              <DesignedForVersion>1.3.100.0</DesignedForVersion>
+            </CompatibleVersionItem>
+          </Items>
+        </CompatibleVersion>
+        <SubSystemsUsed>
+          <Items>
+            <SubSystemItem Name="MP.Config" />
+            <SubSystemItem Name="MP.SkinEngine" />
+          </Items>
+        </SubSystemsUsed>
+      </PluginDependencyItem>
+    </Items>
+  </PluginDependencies>
+  <GeneralInfo>
+    <Name>Vera Controller</Name>
+    <Id>ebb6b1af-6fb9-44e5-a859-9d32ffe20a9e</Id>
+    <Author>Bart Eversdijk</Author>
+    <HomePage>http://www.team-mediaportal.com/extensions/home-automation/micasaverde-vera-controller</HomePage>
+    <ForumPage>http://forum.team-mediaportal.com/mediaportal-plugins-47/plugin-micasaverde-vera-controller-104337/</ForumPage>
+    <UpdateUrl>https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/VeraControl/releases/update.xml</UpdateUrl>
+    <Version>
+      <Major>1</Major>
+      <Minor>2</Minor>
+      <Build>0</Build>
+      <Revision>1</Revision>
+    </Version>
+    <ExtensionDescription>Control your Vera controller from MediaPortal. 
+
+
+
+Supports Scene triggers for starting, hibernating and exiting MediaPortal; Also starting, pausing and stopping media streams.  So dim your lights and close the curtains automatically when MediaPortal starts a movie... 
+
+
+
+Vera is a Z-wave home automation controller from MicasaVerde. 
+
+
+
+This version is tested with:
+
+ - Vera 1 v1.1.1338
+
+ - Vera 2 v1.1.1267
+
+ - Vera 2 v1.1.1362
+
+ - Vera 2 v1.5.255
+
+ - VeraLite
+
+ - Vera 3
+
+ - UI4 &amp; UI5</ExtensionDescription>
+    <VersionDescription>- upgrade to MP 1.8.x and 1.9.0 pre release
+
+
+
+Do NOT update when you still use MP1.4.x.x !!!! or lower</VersionDescription>
+    <DevelopmentStatus>Stable</DevelopmentStatus>
+    <OnlineLocation>https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/VeraControl/releases/VeraControl_v1.2.0.1.mpe1</OnlineLocation>
+    <ReleaseDate>2014-08-18T22:51:05</ReleaseDate>
+    <Tags>home automation,
+z-wave,
+micasaverde,
+vera</Tags>
+    <Location>C:\Users\Bart\Documents\SharpDevelop Projects\VeraControl\releases\VeraControl_v[Version].mpe1</Location>
+    <Params>
+      <Items>
+        <SectionParam Name="Icon">
+          <Value />
+          <ValueType>File</ValueType>
+          <Description>The icon file of the package (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Online Icon">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>The icon file of the package stored online (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Configuration file">
+          <Value />
+          <ValueType>Template</ValueType>
+          <Description>The file used to configure the extension.
+ If have .exe extension the will be executed
+ If have .dll extension used like MP plugin configuration</Description>
+        </SectionParam>
+        <SectionParam Name="Online Screenshots">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>Online stored screenshot urls separated by ; </Description>
+        </SectionParam>
+        <SectionParam Name="Force to uninstall on update">
+          <Value>yes</Value>
+          <ValueType>Bool</ValueType>
+          <Description>Show dialog and force to uninstall previous version when updating an extension. Should only be disabled if you are using an NSIS/MSI installer.</Description>
+        </SectionParam>
+      </Items>
+    </Params>
+  </GeneralInfo>
+  <UniqueFileList>
+    <Items>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\bin\Debug\VeraControl.dll</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{7313a25a-e5a1-46e7-af14-613b3d1294df}-VeraControl.dll</ZipFileName>
+        <DestinationFilename>%Plugins%\Windows\VeraControl.dll</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Default\VeraControl.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{028d1570-2f3e-4ddb-9721-36f94cca1de5}-VeraControl.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Default\VeraControl.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Default\VeraDialogActionTrigger.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{09937fdb-eda7-4fb5-a0c6-b94788cacdb6}-VeraDialogActionTrigger.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Default\VeraDialogActionTrigger.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Default\VeraDialogDeviceControl.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{507aff1a-15af-493d-b9b4-40ef11cfc4cd}-VeraDialogDeviceControl.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Default\VeraDialogDeviceControl.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\DefaultWide\VeraControl.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{85789702-644a-4d04-b55c-8d1b76947ba4}-VeraControl.xml</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\VeraControl.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\DefaultWide\VeraDialogActionTrigger.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{34942e3c-61c3-4475-809b-89fb17f84fbb}-VeraDialogActionTrigger.xml</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\VeraDialogActionTrigger.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\DefaultWide\VeraDialogDeviceControl.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{81cf93f1-6f6f-46de-9370-e4c75596ca9d}-VeraDialogDeviceControl.xml</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\VeraDialogDeviceControl.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\DefaultWide\VeraDialogSceneControl.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{cced0cd3-b45e-4cf1-af86-d268fa728b06}-VeraDialogSceneControl.xml</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\VeraDialogSceneControl.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Default\VeraDialogSceneControl.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{77a408e1-11da-4375-83bb-6b197c362f88}-VeraDialogSceneControl.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Default\VeraDialogSceneControl.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Titan\VeraControl.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{22e71731-936d-4b15-81f8-34ccebd7cc0d}-VeraControl.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\VeraControl.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Titan\VeraDialogActionTrigger.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{25428993-30aa-4bc3-908e-d99dd5c7efbf}-VeraDialogActionTrigger.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\VeraDialogActionTrigger.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Titan\VeraDialogDeviceControl.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f8ca695d-e5db-453a-aa0a-8e102a342883}-VeraDialogDeviceControl.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\VeraDialogDeviceControl.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Titan\VeraDialogSceneControl.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3f236831-9424-4370-92b1-f0779833f42e}-VeraDialogSceneControl.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\VeraDialogSceneControl.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Binary_Light_0.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{89116eb0-9f8f-4115-8585-47c31626e2f2}-Binary_Light_0.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Binary_Light_0.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Binary_Light_100.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6bb2f991-9a12-485d-b619-127cf337a8e6}-Binary_Light_100.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Binary_Light_100.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\default_panel.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{e50d693c-667a-4bca-9b98-94a88d9a26f3}-default_panel.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\default_panel.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Dimmable_Light_0.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{c4930324-5849-4cfb-b4cb-366999094a0d}-Dimmable_Light_0.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Dimmable_Light_0.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Dimmable_Light_100.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{fb44ba6e-e418-469b-8ba4-3fe1a064bb6e}-Dimmable_Light_100.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Dimmable_Light_100.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Dimmable_Light_25.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{7b289b0b-bae4-4636-a12e-ba59429f0cf3}-Dimmable_Light_25.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Dimmable_Light_25.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Dimmable_Light_50.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f75631ed-96fe-4349-9be5-d278daff8cba}-Dimmable_Light_50.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Dimmable_Light_50.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Dimmable_Light_75.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{efb6ef6a-7cdf-48bf-b675-d45378f156e4}-Dimmable_Light_75.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Dimmable_Light_75.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Door_Lock.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{df1a20d3-936c-4b7b-89c5-fb509a998cf2}-Door_Lock.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Door_Lock.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Door_Lock_0.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b1eaf501-4274-4a7f-9e7a-fbcf5cccf440}-Door_Lock_0.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Door_Lock_0.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Door_Lock_100.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f9f6e928-f0fb-4212-8994-c88ae2981829}-Door_Lock_100.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Door_Lock_100.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\energy.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{53f9d0bd-c18e-40ee-8c54-d319744bc032}-energy.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\energy.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\findvera.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{d66f0720-f31a-494f-8f48-d573342f04bb}-findvera.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\findvera.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Generic_IO.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{5c67f3ea-9e86-4b21-adcf-5a8cb00e94c0}-Generic_IO.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Generic_IO.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\generic_sensor.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{48c7aff1-ff51-4c34-873a-9bb717a11eb1}-generic_sensor.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\generic_sensor.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Humidity_Sensor.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{eee55fd4-330f-40a8-b3e1-c728e9ae40cc}-Humidity_Sensor.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Humidity_Sensor.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Insteon.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{7316caa2-a4c9-43e9-9a11-4491aa20e358}-Insteon.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Insteon.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Light_Sensor.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{cfb228c8-c039-41b3-8388-e1292b40d568}-Light_Sensor.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Light_Sensor.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Motion_Sensor_0.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{4c0ff3e4-6770-4f74-9baf-92e3fefc783b}-Motion_Sensor_0.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Motion_Sensor_0.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Motion_Sensor_100.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f84bc452-70f3-4bbf-ae56-00fc3182a8f3}-Motion_Sensor_100.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Motion_Sensor_100.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Power_Meter.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{968b6884-21e9-4357-99d5-b4368901d7b4}-Power_Meter.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Power_Meter.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Scenes.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{d4724f5a-6a6e-4702-b122-58d48b4d6822}-Scenes.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Scenes.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Temperature_Sensor.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{cd6d14cf-c7d2-4258-a8b4-4ac0c02ac1da}-Temperature_Sensor.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Temperature_Sensor.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Thermostat.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6e4a50f0-98dd-4752-af25-7d260e6c4387}-Thermostat.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Thermostat.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Window_Covering.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{81d4d577-b083-4b25-ad60-86ae9f624f8b}-Window_Covering.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Window_Covering.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Ip_Camera.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{9798eb40-4335-4f68-bb2a-fd0f0d5fbe1e}-Ip_Camera.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Ip_Camera.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\IR_Transmitter.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{53a9dd83-eab8-438e-baba-8a268ee55847}-IR_Transmitter.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\IR_Transmitter.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\location.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a76e2517-8056-4311-97b4-181db1ac212e}-location.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\location.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\music_audio.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a08262fe-c4ab-46f9-aaa0-7c1df5132a94}-music_audio.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\music_audio.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\plugins.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ac0d4441-6541-40ff-bec2-7dd1d56b9397}-plugins.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\plugins.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\USB_UIRT.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{551b3c18-0551-4f3a-bb9c-00cc1f9a4875}-USB_UIRT.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\USB_UIRT.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\users.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{e052286c-3cda-4b21-bb78-985eefdba6e6}-users.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\users.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Zwave.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{81a313d6-96ac-4fcf-a7ed-fcd37bde69d8}-Zwave.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Zwave.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\OpenList.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{d0f2d3b6-9ed2-46d2-8835-ac37248e1e95}-OpenList.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\OpenList.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Scenes_active.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{941258f4-e7fc-4f69-8747-aa34eac2daf6}-Scenes_active.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Scenes_active.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Sprinkler.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{963b5319-3ef5-4c08-b3e7-9e8373679e0d}-Sprinkler.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Sprinkler.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\state_command_error.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{18f2cc3a-dba6-4d45-8f92-156653801e96}-state_command_error.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\state_command_error.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\state_connection_error.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3fade779-5798-4a75-b68b-41cb83cd7373}-state_connection_error.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\state_connection_error.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\state_error.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6cfedbe8-a669-41c6-91b1-4117dc2f7595}-state_error.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\state_error.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\state_pending.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{7e67de6c-9aef-4b48-ad0d-2c3e16c93b24}-state_pending.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\state_pending.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\state_success.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{c37da331-8478-4be6-8eed-4fec1dea3fd8}-state_success.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\state_success.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\back.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f79b3f6f-4c5a-4191-9bc7-4c1d9935e6cc}-back.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\back.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Motion_Sensor_bypass.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{66a0c7b4-5521-4bed-af4c-faf90ca114f3}-Motion_Sensor_bypass.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Motion_Sensor_bypass.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\room.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ed4a1bf8-fc80-42c1-a2a0-f715278793e4}-room.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\room.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Window_Covering_0.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{5f51e65a-0d4d-4139-bdc5-2d0e297bfe56}-Window_Covering_0.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Window_Covering_0.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Window_Covering_100.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{bf2c69e0-957d-4869-91b3-514ea6620153}-Window_Covering_100.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Window_Covering_100.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Window_Covering_25.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{9283be3f-62ae-42ae-b665-e6a506c2d0d6}-Window_Covering_25.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Window_Covering_25.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Window_Covering_50.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ecef5e34-97c4-45c4-8026-3fab2413ae9b}-Window_Covering_50.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Window_Covering_50.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Window_Covering_75.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f1ebac2f-1a07-4c79-9cba-0a5992f26af8}-Window_Covering_75.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Window_Covering_75.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\skin\Media\Vera\Thumbs.db</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2dc1e254-a2f0-4d5c-b9fe-e0784896da38}-Thumbs.db</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera\Thumbs.db</DestinationFilename>
+      </FileItem>
+    </Items>
+  </UniqueFileList>
+  <ProjectSettings>
+    <FolderGroups>
+      <FolderGroup InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName />
+        <ZipFileName>Installer{CopyFile}\{73fd586f-091a-4183-a08b-ab1188766f84}-</ZipFileName>
+        <DestinationFilename>%Skin%\Default\media\Vera</DestinationFilename>
+        <Folder>..\skin\Media\Vera</Folder>
+        <Group>IconsDefault</Group>
+        <Recursive>true</Recursive>
+      </FolderGroup>
+      <FolderGroup InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName />
+        <ZipFileName>Installer{CopyFile}\{1450eebe-7f65-4ae9-bfce-d5a499a4fbd3}-</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\media\Vera</DestinationFilename>
+        <Folder>..\skin\Media\Vera</Folder>
+        <Group>IconsDefaultWide</Group>
+        <Recursive>true</Recursive>
+      </FolderGroup>
+    </FolderGroups>
+    <ProjectFilename>VeraControl.xmp2</ProjectFilename>
+    <UpdatePath1>C:\Users\Bart\Documents\SharpDevelop Projects\VeraControl\releases\update.xml</UpdatePath1>
+    <UpdatePath2 />
+    <UpdatePath3 />
+  </ProjectSettings>
+  <IsSkin>false</IsSkin>
+</PackageClass>
