@@ -7,7 +7,7 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/VeraControl.mpe1` - install it from MediaPortal Configuration via
+Ready-made package: `dist/VeraControl-1.1.1.0.mpe1` - install it from MediaPortal Configuration via
 *Extensions -> File -> Install package*.
 
 ## Building
@@ -28,3 +28,8 @@ msbuild VeraControl.csproj /t:Rebuild /p:Configuration=Release /p:Platform=AnyCP
 * package passes release preflight and portable client smoke test
 
 Origin and licence: see `NOTICE.md`.
+
+## Skins
+
+The package ships only the plugin payload and no `%Skin%` files. The maintained
+MediaPortal 1.39 skins carry this plugin's layouts and media.
