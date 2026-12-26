@@ -7,7 +7,7 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/VeraControl-1.1.2.0.mpe1` - install it from MediaPortal Configuration via
+Ready-made package: `dist/VeraControl-1.1.3.0.mpe1` - install it from MediaPortal Configuration via
 *Extensions -> File -> Install package*.
 
 ## Building
@@ -41,3 +41,8 @@ MediaPortal 1.39 skins carry this plugin's layouts and media.
 - The window class overrides `GetModuleName()`, so MediaPortal no longer
   resolves the missing language string 101972 (`#currentmodule` lookup) when
   the plugin window opens.
+
+### 1.1.3.0 (2026-12-26)
+
+- The connection error dialog (`NoConnection`) is now shown on the MediaPortal main thread via `GUIWindowManager.SendThreadCallbackAndWait`. The method is called from the worker thread started in `Render()`; creating the `GUIDialogText` there loaded the dialog skin on the wrong thread and threw a NullReferenceException in `SetHeading`, which ended the MediaPortal process (Avalon, Titan on x64/x86).
+

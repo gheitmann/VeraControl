@@ -1628,6 +1628,15 @@ namespace VeraControl
 
     private void NoConnection(int veraId)
     {
+      // Called from the worker thread started in Render(): every GUI call
+      // (dialog reset/LoadSkin, SetHeading, DoModal) has to run on the
+      // MediaPortal main thread, otherwise MediaPortal loads the dialog skin on
+      // the wrong thread and GUIDialogText.SetHeading throws a NullReference.
+      if (Thread.CurrentThread.Name != "MPMain" && Thread.CurrentThread.Name != "Config Main")
+      {
+        GUIWindowManager.SendThreadCallbackAndWait(NoConnectionOnMainThread, 0, 0, veraId);
+        return;
+      }
       GUIDialogText dlg = (GUIDialogText)GUIWindowManager.GetWindow((int)GUIWindow.Window.WINDOW_DIALOG_TEXT);
       if (dlg != null)
       {
@@ -1644,6 +1653,12 @@ namespace VeraControl
         }
         dlg.DoModal(GUIWindowManager.ActiveWindow);
       }
+    }
+
+    private int NoConnectionOnMainThread(int param1, int param2, object data)
+    {
+      NoConnection((int)data);
+      return 0;
     }
   }
 }
