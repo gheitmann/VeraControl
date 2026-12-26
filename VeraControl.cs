@@ -165,6 +165,11 @@ namespace VeraControl
 
     #region ISetupForm Members
 
+    public override string GetModuleName()
+    {
+      return "Vera Controller";
+    }
+
     // Returns the name of the plugin which is shown in the plugin menu
     public string PluginName()
     {

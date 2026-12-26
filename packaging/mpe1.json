@@ -4,14 +4,14 @@
   "version": [
     1,
     1,
-    1,
+    2,
     0
   ],
   "author": "gheitmann",
   "homepage": "",
   "forum_page": "",
   "description": "VeraControl plugin for MediaPortal 1.39.",
-  "release_date": "2026-12-25T00:00:00",
+  "release_date": "2026-12-26T00:00:00",
   "files": [
     {
       "local": "packaging/payload/{d066ac11-5a9d-4f7c-91be-1c7013991aef}-VeraControl.dll",

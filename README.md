@@ -7,7 +7,7 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/VeraControl-1.1.1.0.mpe1` - install it from MediaPortal Configuration via
+Ready-made package: `dist/VeraControl-1.1.2.0.mpe1` - install it from MediaPortal Configuration via
 *Extensions -> File -> Install package*.
 
 ## Building
@@ -33,3 +33,11 @@ Origin and licence: see `NOTICE.md`.
 
 The package ships only the plugin payload and no `%Skin%` files. The maintained
 MediaPortal 1.39 skins carry this plugin's layouts and media.
+
+## Changes
+
+### 1.1.2.0 (2026-12-26)
+
+- The window class overrides `GetModuleName()`, so MediaPortal no longer
+  resolves the missing language string 101972 (`#currentmodule` lookup) when
+  the plugin window opens.
