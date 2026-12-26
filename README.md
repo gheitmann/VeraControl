@@ -46,15 +46,14 @@ MediaPortal 1.39 skins carry this plugin's layouts and media.
 
 - The connection error dialog (`NoConnection`) is now shown on the MediaPortal main thread via `GUIWindowManager.SendThreadCallbackAndWait`. The method is called from the worker thread started in `Render()`; creating the `GUIDialogText` there loaded the dialog skin on the wrong thread and threw a NullReferenceException in `SetHeading`, which ended the MediaPortal process (Avalon, Titan on x64/x86).
 
-
 <!-- final-verification-screenshots -->
 ## Screenshots
 
-Curated screenshots from the MediaPortal 1.39 end-to-end verification (VeraControl, x64, seeded test data):
+Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification (VeraControl, x64, 1920x1080, seeded test data):
 
 | Skin | View | Screenshot |
 | --- | --- | --- |
-| Apollo | Main window | ![VeraControl – Apollo – Main window](docs/screenshots/x64-Apollo-main-01.png) |
-| Apollo | Interaction state | ![VeraControl – Apollo – Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
-| Ares | Main window | ![VeraControl – Ares – Main window](docs/screenshots/x64-Ares-main-01.png) |
-| Ares | Interaction state | ![VeraControl – Ares – Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
+| Apollo | Interaction state | ![VeraControl - Apollo - Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
+| Apollo | Main window | ![VeraControl - Apollo - Main window](docs/screenshots/x64-Apollo-main-01.png) |
+| Ares | Interaction state | ![VeraControl - Ares - Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
+| Ares | Main window | ![VeraControl - Ares - Main window](docs/screenshots/x64-Ares-main-01.png) |
