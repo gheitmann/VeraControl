@@ -1634,7 +1634,24 @@ namespace VeraControl
       // the wrong thread and GUIDialogText.SetHeading throws a NullReference.
       if (Thread.CurrentThread.Name != "MPMain" && Thread.CurrentThread.Name != "Config Main")
       {
-        GUIWindowManager.SendThreadCallbackAndWait(NoConnectionOnMainThread, 0, 0, veraId);
+        // SendThreadCallbackAndWait blocks forever if the GUI message loop has stopped.
+        // Marshal to the GUI thread with a bounded wait on our own completion signal.
+        using (ManualResetEvent done = new ManualResetEvent(false))
+        {
+          GUIWindowManager.SendThreadCallback((p1, p2, o) =>
+          {
+            try { return NoConnectionOnMainThread(p1, p2, o); }
+            finally
+            {
+              try { done.Set(); }
+              catch (ObjectDisposedException) { }
+            }
+          }, 0, 0, veraId);
+          if (!done.WaitOne(5000))
+          {
+            Log.Warn("VeraControl: NoConnection GUI callback timed out; GUI message loop may be stopped");
+          }
+        }
         return;
       }
       GUIDialogText dlg = (GUIDialogText)GUIWindowManager.GetWindow((int)GUIWindow.Window.WINDOW_DIALOG_TEXT);
