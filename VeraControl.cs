@@ -698,7 +698,9 @@ namespace VeraControl
             { // Show message only once!
               if (_vera.boxes[veraid].status.system.dataversion == "0")
               {   // Give message dialog on never connected...
-                new Thread ((object myid) => { NoConnection((int)myid); }).Start(veraid);
+                Thread noConnectionThread = new Thread((object myid) => { NoConnection((int)myid); });
+                noConnectionThread.IsBackground = true;
+                noConnectionThread.Start(veraid);
               } else {
                 // Give an error message on screen
                 _vera.boxes[veraid].status.system.ReportConnectionError(_vera.boxes[veraid].lastUpdateError);
